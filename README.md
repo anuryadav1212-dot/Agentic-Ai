@@ -23,5 +23,10 @@ Did the agent really get better or did it just get lucky?
 The resources for all weeks would be structured on the [notion](https://app.notion.com/p/SkillForge-Mentee-Guide-42831d02548f81bf9fdeeb753e1b9b5f) page.
 
 ### Before you start
-- Download git following the instructions based on your operating system [here](https://git-scm.com/install/)
-- Download python if you are on windows from https://www.python.org/downloads/windows/. Linux and Mac come with python preinstalled.
+#### Get a gemini api key
+- Go to https://aistudio.google.com/docs/api-key
+- Click on create or view a Gemini API key
+- On top right corner, click create API key.
+- Give your project any name(create a project if you don't have one) eg: WiDS and optionally name your api key
+- Copy the api key.
+- Set the api key environment variable as per the steps on https://aistudio.google.com/docs/api-key (go down to setting up your environment) according to your OS.
